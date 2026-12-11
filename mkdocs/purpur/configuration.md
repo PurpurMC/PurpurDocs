@@ -1928,6 +1928,51 @@ For a more clear explanation of the world settings section of the config, feel f
         * max
             - **default**: 5
             - **description**: The maximum number of babies this mob can have when bred
+#### frostbite
+* ##### ridable
+    - **default**: false
+    - **description**: Makes this mob mountable
+* ##### controllable
+    - **default**: true
+    - **description**: Makes this mob WASD controllable
+* ##### can-pick-up-loot
+    - **default**: default
+    - **description**:
+        `default` - respects the `mobGriefing` gamerule
+        `true` - permanently enables the ability for mobs that can pick up loot to pick up loot
+        `false` - permanently disables the ability for mobs that can pick up loot to pick up loot
+* ##### ridable-in-water
+    - **default**: true
+    - **description**: Makes this mob mountable in water (it won't eject you)
+* ##### takes-damage-from-water
+    - **default**: false
+    - **description**: Set to true for this mob to start taking damage from water
+* ##### can-break-doors
+    - **default**: false
+    - **description**: Set to true to allow drowned to break doors
+* ##### jockey
+    * ###### only-babies
+        - **default**: true
+        - **description**: Only babies can ride chickens
+    * ###### chance
+        - **default**: 0.05
+        - **description**: Percent chance (0.0 - 1.0) of riding a chicken when spawned
+    * ###### try-existing-chickens
+        - **default**: true
+        - **description**: Scan for existing chickens to spawn on
+* ##### attributes
+    * ###### max_health
+        - **default**: 20.0
+        - **description**: Max health attribute
+    * ###### scale
+        - **default**: 1.0
+        - **description**: Scale attribute
+    * ###### spawn_reinforcements
+        - **default**: 0.1
+        - **description**: Percent chance (0.0 - 1.0) this mob will spawn reinforcements
+* ##### always-drop-exp
+    - **default**: false
+    - **description**: Set to true if this mob should always drop experience
 #### ghast
 * ##### ridable
     - **default**: false
@@ -3384,6 +3429,25 @@ based on the world difficulty. [Read more here]({{ project.source }}/blob/61fc0a
         * max
             - **default**: 1
             - **description**: The maximum number of babies this mob can have when bred
+#### sulfur_cube
+* ##### ridable
+    - **default**: false
+    - **description**: Makes this mob mountable
+* ##### controllable
+    - **default**: true
+    - **description**: Makes this mob WASD controllable
+* ##### ridable-in-water
+    - **default**: true
+    - **description**: Makes this mob mountable in water (it won't eject you)
+* ##### move-when-block-swallowed
+    - **default**: false
+    - **description**: Makes this mob move while ridden, even when it has swallowed a block
+* ##### takes-damage-from-water
+    - **default**: false
+    - **description**: Set to true for this mob to start taking damage from water
+* ##### always-drop-exp
+    - **default**: false
+    - **description**: Set to true if this mob should always drop experience
 #### tadpole
 * ##### ridable
     - **default**: false
