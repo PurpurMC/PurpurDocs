@@ -321,6 +321,7 @@ Requires the [`bukkit.command.ping`](permissions#bukkitcommandping) permission
 
 - **default**: &lt;green>%s's ping is %sms
 - **description**: Output when `/ping <user>` is run.
+- **format arguments**: The first `%s` is the target player's username; the second `%s` is their ping in milliseconds. Use `%1$s` and `%2$s` to reference them explicitly, for example `<green>%1$s: %2$s ms`.
 
 #### uptime-command-output
 Requires the [`bukkit.command.uptime`](permissions#bukkitcommanduptime) permission
